@@ -34,7 +34,7 @@ reviewed any content, and small-sample results are exploratory.
 | --- | --- |
 | `packages/medeval_audit/loaders.py` | `DatasetSpec`, the `DATASETS` registry, the row normalisers, and `load_split`, which tries the loading strategies in order: the `datasets` library builder, `hf-cache-arrow`, then a direct download (`direct-json` for MedQA, `direct-parquet` for MedMCQA). |
 | `packages/medeval_study/datasets.py` | Builds `DATASET_LICENCES` from `DATASETS`, converts normalised rows into study items, validates them, and exposes `load_mcq_items`, `register_dataset`, the cache helpers and the offline guards. |
-| [DATA_LICENSES.md](../DATA_LICENSES.md) | The human-readable licence and tracking record for every dataset and artefact. |
+| [DATA_LICENSES.md](DATA_LICENSES.md) | The human-readable licence and tracking record for every dataset and artefact. |
 
 `DATASET_LICENCES` maps a dataset key to a `DatasetLicence`: `key`, `hf_repo`,
 `licence`, `licence_evidence`, `redistribute`, `attribution` and `homepage`. The
@@ -143,9 +143,9 @@ owns it, and it appears in `DATASET_LICENCES` with the licence you pass.
 
 ## Related documentation
 
-- [DATA_LICENSES.md](../DATA_LICENSES.md) — the tracked licence and artefact record.
+- [DATA_LICENSES.md](DATA_LICENSES.md) — the tracked licence and artefact record.
 - [CONTRIBUTING.md](../CONTRIBUTING.md) — setup, checks and contribution rules.
-- [USER_GUIDE.md](../USER_GUIDE.md) — how datasets are fetched and used in a run.
-- [VERIFY_ME.md](../VERIFY_ME.md) — what is verified and what remains uncertain.
+- [USER_GUIDE.md](USER_GUIDE.md) — how datasets are fetched and used in a run.
+- [VERIFY_ME.md](VERIFY_ME.md) — what is verified and what remains uncertain.
 - [docs/architecture.md](architecture.md) — where the audit and study layers sit.
 - [BYOK_QUICKSTART.md](BYOK_QUICKSTART.md) — setup and a first dry run.

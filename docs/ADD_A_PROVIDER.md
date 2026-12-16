@@ -126,10 +126,10 @@ Rules that matter:
 
 - [BYOK_QUICKSTART.md](BYOK_QUICKSTART.md) — the user-facing path for adding a
   connection and key.
-- [USER_GUIDE.md](../USER_GUIDE.md) — the Models page, Test connection and caps in
+- [USER_GUIDE.md](USER_GUIDE.md) — the Models page, Test connection and caps in
   detail.
 - [CONTRIBUTING.md](../CONTRIBUTING.md) — setup and the checks expected before a
   pull request.
-- [VERIFY_ME.md](../VERIFY_ME.md) — what is verified, and where the current preset
+- [VERIFY_ME.md](VERIFY_ME.md) — what is verified, and where the current preset
   sources are recorded.
 - [SECURITY.md](../SECURITY.md) — keys, loopback binding and private reporting.

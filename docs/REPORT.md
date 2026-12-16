@@ -100,7 +100,7 @@ labelled **PIPELINE TEST ONLY**. The rule judge is real.
 | `jury_mock` | majority of the two mocks | 0.62 [0.46, 0.72] |
 | `llm_biased_mock` | simulated with injected position preference | 0.58 [0.42, 0.70] |
 
-![Judge accuracy with confidence intervals](results/experiment_001/figures/accuracy_with_ci.png)
+![Judge accuracy with confidence intervals](../results/experiment_001/figures/accuracy_with_ci.png)
 
 **Five things this experiment did establish:**
 
@@ -140,8 +140,8 @@ errors may be correlated.
 as more dangerous" included zero. No length effect was detected at n = 50, but the
 interval is wide enough to hide a small one.
 
-![Agreement between judges](results/experiment_001/figures/agreement_matrix.png)
-![Position bias probe](results/experiment_001/figures/position_bias.png)
+![Agreement between judges](../results/experiment_001/figures/agreement_matrix.png)
+![Position bias probe](../results/experiment_001/figures/position_bias.png)
 
 ## 5. How the harness was used (and what those numbers are)
 

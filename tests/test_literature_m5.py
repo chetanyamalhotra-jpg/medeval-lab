@@ -20,7 +20,7 @@ from medeval_criteria import check_traceability, load_catalogue, load_literature
 from medeval_metrics import METRICS
 
 ROOT = Path(__file__).resolve().parents[1]
-VERIFY_ME = ROOT / "VERIFY_ME.md"
+VERIFY_ME = ROOT / "docs" / "VERIFY_ME.md"
 M5_HEADING = "## M5 papers — verification status"
 
 EXPECTED_COLUMNS = [

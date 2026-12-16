@@ -125,7 +125,7 @@ count and treat the snapshot as unverified. If the prefix does not match, the
 upstream `main` branch has changed since the archive: you are looking at a different
 snapshot, so the comparison is not like-for-like. Dataset drift is a known limitation
 and the repository does not redistribute item text to pin it for you; see
-[DATA_LICENSES.md](../DATA_LICENSES.md).
+[DATA_LICENSES.md](DATA_LICENSES.md).
 
 ### 2. Run it
 
@@ -236,15 +236,15 @@ No one else has reproduced these numbers. This page describes what the archive
 allows you to re-analyse and what a personal re-run would mean; it is not a
 replication claim. The honest summary of the original result — one judge, one
 sample, near-ceiling accuracy and confidence that never expressed doubt — is in
-[REPORT_v0.2.md](../REPORT_v0.2.md), and the open limitations are listed in
-[VERIFY_ME.md](../VERIFY_ME.md).
+[REPORT_v0.2.md](REPORT.md), and the open limitations are listed in
+[VERIFY_ME.md](VERIFY_ME.md).
 
 ## Related documentation
 
 - [BYOK_QUICKSTART.md](BYOK_QUICKSTART.md) — the app and headless key paths.
-- [USER_GUIDE.md](../USER_GUIDE.md) — Experiment 002 flows, caps and resuming.
-- [TROUBLESHOOTING.md](../TROUBLESHOOTING.md) — Ollama, timeouts, empty replies.
-- [DATA_LICENSES.md](../DATA_LICENSES.md) — why item text is not redistributed.
-- [VERIFY_ME.md](../VERIFY_ME.md) — verified, unverified and blocked claims.
+- [USER_GUIDE.md](USER_GUIDE.md) — Experiment 002 flows, caps and resuming.
+- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — Ollama, timeouts, empty replies.
+- [DATA_LICENSES.md](DATA_LICENSES.md) — why item text is not redistributed.
+- [VERIFY_ME.md](VERIFY_ME.md) — verified, unverified and blocked claims.
 - [CONTRIBUTING.md](../CONTRIBUTING.md) — development setup and checks.
 - [SECURITY.md](../SECURITY.md) — key handling and private reporting.

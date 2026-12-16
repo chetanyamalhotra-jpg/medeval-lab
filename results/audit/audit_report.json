@@ -1862,7 +1862,6 @@
         "caveat": "Screens only. They cannot show that a model was trained on an item, and a clean screen does not make a score contamination-free."
       },
       "notes": [
-        "datasets.load_dataset: PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\chait\\\\.cache\\\\huggingface\\\\hub\\\\datasets--GBaker--MedQA-USMLE-4-options-hf'; hf-cache-arrow: FileNotFoundError: no cached arrow file for GBaker/MedQA-USMLE-4-options-hf split=dev",
         "loaded with fallback strategy 'direct-json'; the primary datasets.load_dataset path was unavailable in this environment"
       ],
       "toolkit_version": "0.1.0",

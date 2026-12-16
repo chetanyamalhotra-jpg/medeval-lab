@@ -126,7 +126,7 @@ run. Fetch it once; this is a public download, needs no API key and costs nothin
 
 The command prints the licence and the licence evidence. `medeval data status` lists
 which datasets are cached. MedQA-USMLE is CC-BY-SA-4.0 and item text is not
-redistributed; see [DATA_LICENSES.md](../DATA_LICENSES.md).
+redistributed; see [DATA_LICENSES.md](DATA_LICENSES.md).
 
 ## 7. Small live run with caps
 
@@ -302,12 +302,12 @@ the key at the provider.
 
 ## Read next
 
-- [USER_GUIDE.md](../USER_GUIDE.md) — every app flow in detail, including the
+- [USER_GUIDE.md](USER_GUIDE.md) — every app flow in detail, including the
   Experiment 003 stages.
-- [TROUBLESHOOTING.md](../TROUBLESHOOTING.md) — token problems, 401/403/429 errors,
+- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — token problems, 401/403/429 errors,
   empty reasoning-model replies, timeouts, Ollama.
 - [SECURITY.md](../SECURITY.md) — key handling, threat model and private reporting.
-- [VERIFY_ME.md](../VERIFY_ME.md) — what is verified, unverified, blocked or
+- [VERIFY_ME.md](VERIFY_ME.md) — what is verified, unverified, blocked or
   exploratory in this repository.
 - [REPRODUCE_EXPERIMENT_002.md](REPRODUCE_EXPERIMENT_002.md) — re-run or re-analyse
   the archived Experiment 002.
