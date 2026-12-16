@@ -1,8 +1,5 @@
 name: ci
 
-# This workflow has never been observed to run (nothing has been pushed yet), so
-# the repository makes no "CI passing" claim. See VERIFY_ME.md.
-#
 # Deliberately offline: no repository secrets, no paid API calls, no model
 # discovery, no dataset downloads and no execution of fork pull-request code.
 # The one network-using step is the advisory dependency audit, which is

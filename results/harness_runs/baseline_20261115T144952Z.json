@@ -7,7 +7,7 @@
     "medqa_4options_medeval"
   ],
   "limit": 20,
-  "include_path": "C:\\Users\\chait\\OneDrive\\Documents\\deepseek-harness\\default-workspace\\medeval-lab\\data\\tasks",
+  "include_path": "data/tasks",
   "harness_version": "0.4.14.dev0",
   "results": {
     "medmcqa_medeval": {

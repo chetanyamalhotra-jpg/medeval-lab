@@ -33,22 +33,37 @@ offline re-grading, paper-grade statistics, and publication exports
 (`report.md`, LaTeX, BibTeX, deterministic `bundle.zip`). Experiment 002 ran
 against one real judge; Experiment 003 is **built but not run** — the owner runs
 it live with their own keys. Ten former hidden items remain exposed in early Git
-history and must not be treated as hidden. Read `VERIFY_ME.md` before citing
-anything, `OSS_AUDIT.md` for what the open-source audit found,
+history and must not be treated as hidden. Read [docs/OSS_AUDIT.md](docs/OSS_AUDIT.md)
+for what the open-source audit found,
 `docs/PAPER_PACK_SPEC.md` for the pack format, and
 `docs/BYOK_QUICKSTART.md` for the bring-your-own-key walkthrough.
 
 ---
 
-## Quick start (Windows, PowerShell)
+## Quick start
+
+### POSIX (macOS / Linux) or `uv`
+
+```bash
+cd <repo>
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m medeval doctor
+python -m pytest
+python -m medeval ui
+```
+
+### Windows (PowerShell)
 
 ```powershell
 cd <repo>
 py -3 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m medeval doctor
-.\.venv\Scripts\python.exe -m pytest
-.\.venv\Scripts\python.exe -m medeval ui
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m medeval doctor
+python -m pytest
+python -m medeval ui
 ```
 
 That is the whole path: a pinned environment, an environment check, the test
@@ -61,8 +76,8 @@ including dry runs that spend nothing.
 Next: **Models page → add a connection → paste your key → test it → pick a listed
 model → assign a judge role → dry run → small live run with caps**, or read
 [docs/BYOK_QUICKSTART.md](docs/BYOK_QUICKSTART.md). Full walkthrough:
-[USER_GUIDE.md](USER_GUIDE.md). Failures:
-[TROUBLESHOOTING.md](TROUBLESHOOTING.md). Security model:
+[docs/USER_GUIDE.md](docs/USER_GUIDE.md). Failures:
+[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md). Security model:
 [SECURITY.md](SECURITY.md). Contributing: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What it does
@@ -264,8 +279,7 @@ runs) and **Settings** (paths, caps, prices, licences, key status without values
 
 | File | Contents |
 |---|---|
-| `REPORT_v0.2.md` | Experiment 002 results and the app (v0.2 numbers) |
-| `REPORT.md` | plain-language summary of the whole project |
+| `docs/REPORT.md` | plain-language summary of the whole project |
 | `results/study_runs/exp002-main/report.md` | auto-generated Experiment 002 report |
 | `results/study_runs/exp002-main/metrics.json` | machine-readable metrics with intervals |
 | `results/study_runs/exp002-main/items.csv` | per-item verdicts (no benchmark text) |
@@ -274,9 +288,7 @@ runs) and **Settings** (paths, caps, prices, licences, key status without values
 | `results/audit/datasets.csv` | licence, evidence URL, row count, content fingerprint per dataset |
 | `results/experiment_001/report.md` | Experiment 001 tables + figures |
 | `experiments/003_frontier_judges/PLAN.md` | Experiment 003 pre-registration |
-| `VERIFY_ME.md` | everything not verified, failed, skipped or uncertain |
-| `DECISIONS.md` | every design choice and why (D-001 to D-052) |
-| `NEXT_STEPS.md` | what to review first, and how to run things |
+| `docs/DECISIONS.md` | every design choice and why (D-001 to D-052) |
 
 ## Model backends (one client, environment variables only)
 
@@ -325,7 +337,6 @@ how_we_operationalize, limitations, verified`.
 Every criterion and metric cites at least one row, and CI fails if a citation has
 no row. DOIs were checked against Crossref/DataCite; **20 of 21 resolved to a
 title-matching record** — the exception is MedHallu, left unverified on purpose.
-See `VERIFY_ME.md`.
 
 ## What this deliberately does not do
 
