@@ -26,19 +26,19 @@ numpy==2.5.4
 pandas==3.1.2
 scipy==1.18.1
 matplotlib==3.11.2
-PyYAML==6.0.4
+PyYAML==6.0.5
 jsonschema==4.26.0
 requests==2.34.2
 python-dotenv==1.2.4
 
 # Local web app (loopback only; served from static files, no build step)
-fastapi==0.167.0
-uvicorn==0.56.0
+fastapi==0.168.3
+uvicorn==0.58.0
 
 # Test and lint tooling
 pytest==9.2.0
 httpx==0.29.0
-ruff==0.17.7
+ruff==0.17.8
 
 # Harness import-time dependencies (needed because lm_eval is imported from the
 # source checkout rather than installed as a wheel)
@@ -54,4 +54,4 @@ dill==0.4.1
 word2number==1.1
 more-itertools==11.2.1
 typing_extensions==4.16.0
-tqdm==4.70.1
+tqdm==4.70.2
